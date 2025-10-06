@@ -41,11 +41,7 @@ export default function Page() {
                                 className="bg-blue-500  text-white font-semibold px-8 py-3 rounded-full hover:bg-blue-600 transition">
                                 hitung
                             </button>
-                            <button
-                                type="button"
-                                className="bg-red-500 mt-3 text-white font-semibold px-8 py-3 rounded-full hover:bg-red-600 transition">
-                                bersih
-                            </button>
+                          clea
                     </div>
                 </form>
             </div>
