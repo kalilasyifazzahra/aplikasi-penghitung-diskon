@@ -5,8 +5,6 @@ import React, { useState } from "react";
 export default function Page() {
     const handleSubmit = (e) => {
         e.preventDefault();
-        // Lakukan perhitungan di sini
-        alert("Form submitted!");
     };
 
     return (
@@ -41,8 +39,16 @@ export default function Page() {
                                 className="bg-blue-500  text-white font-semibold px-8 py-3 rounded-full hover:bg-blue-600 transition">
                                 hitung
                             </button>
-                          clea
                     </div>
+                    <div className="flex flex-col gap-2 mt-4">
+                            <button
+                                type="submit"
+                                className="bg-red-500  text-white font-semibold px-8 py-3 rounded-full hover:bg-red-600 transition">
+                                    bersih
+                            </button>
+                    </div>
+
+
                 </form>
             </div>
 
